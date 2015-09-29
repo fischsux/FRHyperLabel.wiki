@@ -24,4 +24,4 @@ NSDictionary *attributes = @{NSFontAttributeName: [UIFont preferredFontForTextSt
 hyperLabel.attributedText = [[NSAttributedString alloc]initWithString:string attributes:attributes];
 ```
 
-Hopefully this would solve the issue in most cases, let me know if you find that this is not working for you either.
+Hopefully this would solve the issue in most cases, let me know if it's still not working for you.
