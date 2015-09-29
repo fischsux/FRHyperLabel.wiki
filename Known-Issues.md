@@ -9,7 +9,7 @@
 
 However, there is a work around to make everything work: try to include an explicit font setting in the attributes of the initial NSAttributedString, for example:
 
-##### Instead of doing these:
+##### Instead of doing:
 ```objc
 NSString *string = @"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis blandit eros, sit amet vehicula justo. Nam at urna neque. Maecenas ac sem eu sem porta dictum nec vel tellus.";
 
