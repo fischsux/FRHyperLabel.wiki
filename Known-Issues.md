@@ -5,7 +5,7 @@
 
 
 #### 1. Multiple Lines Issue.
-`FRHyperLabel` seems not working correctly when texts are wrapped to multiple lines automatically. I haven't found out a proper way to solve way.
+`FRHyperLabel` seems not working correctly when texts are wrapped to multiple lines automatically. I haven't found out a proper way to solve it.
 
 However, there is a work around to make everything work: try to include an explicit font setting in the attributes of the initial NSAttributedString, for example:
 
